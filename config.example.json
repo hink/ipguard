@@ -1,0 +1,17 @@
+{
+  "family": "inet",
+  "table": "ipguard",
+  "chain": "ipguard-input",
+  "set_name_prefix": "ipguard_",
+  "blocksets": [
+    {
+      "name": "asn_11878",
+      "module": "asn",
+      "description": "AS11878 Tzulo, Inc",
+      "block": true,
+      "config": {
+        "asn": 11878
+      }
+    }
+  ]
+}
